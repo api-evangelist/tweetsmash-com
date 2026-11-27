@@ -1,4 +1,4 @@
-# tweetsmash-com
+# Tweetsmash
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tweetsmash-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tweetsmash.com/
+Tweetsmash provides a platform to search, organize, and export your X (formerly Twitter) bookmarks. Users can import their Twitter bookmarks, apply AI‑generated digests, schedule deliveries, and sync the data to tools like Notion or Google Sheets. The service offers tiered pricing, a free trial, and developer resources including API documentation, SDKs, and webhook support for real‑time bookmark events.
+
+**Areas:** Company · Bookmarks · XPlatform · API · AI
+
+## Tweetsmash on APIs.io
+
+Everything profiled for Tweetsmash is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tweetsmash-com/](https://apis.io/providers/tweetsmash-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Tweetsmash API](https://apis.io/apis/tweetsmash-com/tweetsmash-api/) — Tweetsmash REST API for accessing saved X (Twitter) posts, labels, smart views and exports.
+- [Tweetsmash Bookmarks API](https://apis.io/apis/tweetsmash-com/tweetsmash-com-bookmarks-api/) — Read the posts a user has saved.
+- [Tweetsmash Exports API](https://apis.io/apis/tweetsmash-com/tweetsmash-com-exports-api/) — Turn a selection of saved posts into a file.
+- [Tweetsmash Labels API](https://apis.io/apis/tweetsmash-com/tweetsmash-com-labels-api/) — Create, apply and remove labels.
+- [Tweetsmash Smart views API](https://apis.io/apis/tweetsmash-com/tweetsmash-com-smart-views-api/) — Saved filters over the library.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tweetsmash Agentic Access](https://apis.io/agentic-access/tweetsmash-com/tweetsmash-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tweetsmash Com Context](https://apis.io/jsonld/tweetsmash-com/tweetsmash-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tweetsmash API Rules](https://apis.io/rules/tweetsmash-com/tweetsmash-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tweetsmash Authentication](https://apis.io/security/tweetsmash-com/tweetsmash-com-authentication/)
+- [Tweetsmash Domain Security](https://apis.io/security/tweetsmash-com/tweetsmash-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tweetsmash Plans Pricing](https://apis.io/plans/tweetsmash-com/tweetsmash-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.tweetsmash.com/)
+- [Getting started](https://www.tweetsmash.com/api-docs/getting-started)
+- [API reference](https://www.tweetsmash.com/api-docs)
+- [Pricing](https://www.tweetsmash.com/pricing)
+- [Sign up](https://www.tweetsmash.com/signup)
+- [Changelog](https://www.tweetsmash.com/changelog)
+- [Terms of service](https://www.tweetsmash.com/terms)
+- [Privacy policy](https://www.tweetsmash.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 59.1** — strong · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 73.2 |
+
+**Agent readiness 68.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tweetsmash-com/](https://apis.io/providers/tweetsmash-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tweetsmash: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tweetsmash-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
